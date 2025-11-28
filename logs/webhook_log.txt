@@ -1,0 +1,700 @@
+
+2025-11-28T10:25:01.720Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"497","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:56::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=e35390e264e11a9f271fd66e386b195b0033f683","x-hub-signature-256":"sha256=6783e3cac4b803e9dd28bdb82e49eccc7c10a00c690bda378d0d948c79d44bf8"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDODA2MEIzRDE2OTBDOTYzQTlGREFCMEQ2MTc4N0IwAA==","timestamp":"1764325501","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:04.180Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:5e::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=253a6b0faa7f0e6ab9c045b3a3db5c73816e7ae3","x-hub-signature-256":"sha256=9a7c42f9a363d7e052904c47e627ce9bfb885f883b3a4260e99a6a8c7bc75f6e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjVFOTkwOTgzNTQzQUIzNDA3MQA=","status":"sent","timestamp":"1764325504","recipient_id":"5216182384569","conversation":{"id":"86f7a5338148fc1b0966bde4a4704757","expiration_timestamp":"1764325504","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:04.498Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:70::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=843b7b49a5ae02e8a0960049e44ae0c955da138d","x-hub-signature-256":"sha256=a66537a4813dd50bf092aeccc540b80489a97f816e64179668be5547af490fb9"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjVFOTkwOTgzNTQzQUIzNDA3MQA=","status":"delivered","timestamp":"1764325504","recipient_id":"5216182384569","conversation":{"id":"86f7a5338148fc1b0966bde4a4704757","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:09.473Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:5::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=ef9cee0aa9d0b8c382be8b1c346627cbda20e57b","x-hub-signature-256":"sha256=11b0be38ad06abcedfe875ecfb4e6748cd94a060ae6e222dcbff1f4c0dcc4f57"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDMTZFMDhBRjE4RjVGRkNDNzkyQ0I5QjQ5MUQ1NzkzAA==","timestamp":"1764325509","text":{"body":"1"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:11.297Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:7::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=a3c455ed9e4614d4a12a6ced9630b4c1a6d04db2","x-hub-signature-256":"sha256=a37a107dc64582edc4d86a40aaf122a34aa418f257ca699d75248f2c202c5fd7"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjg4QUIwQkZDMjY2N0M3MTdCQgA=","status":"sent","timestamp":"1764325511","recipient_id":"5216182384569","conversation":{"id":"e465f8cc41da8d641fc0aa74058ce114","expiration_timestamp":"1764325511","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:11.514Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:55::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f0403a16bd5b42ab10ecabc6082c7c80d6c49621","x-hub-signature-256":"sha256=d60fa8d746eaace099458bf4ae96cae659388224f9cd3d2f1579ee280390eeba"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjg4QUIwQkZDMjY2N0M3MTdCQgA=","status":"delivered","timestamp":"1764325511","recipient_id":"5216182384569","conversation":{"id":"e465f8cc41da8d641fc0aa74058ce114","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:11.891Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:70::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f0403a16bd5b42ab10ecabc6082c7c80d6c49621","x-hub-signature-256":"sha256=d60fa8d746eaace099458bf4ae96cae659388224f9cd3d2f1579ee280390eeba"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjg4QUIwQkZDMjY2N0M3MTdCQgA=","status":"delivered","timestamp":"1764325511","recipient_id":"5216182384569","conversation":{"id":"e465f8cc41da8d641fc0aa74058ce114","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:18.294Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:6::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=be887cfe5fcacd1f8bee184b429ea7cc3b546fc7","x-hub-signature-256":"sha256=5d990f5f4adc8c9737b7fb1d9b06256223fd0ab264c016c519c941709f5db01b"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDOTU1QzhDOUFDRDBGOTdDMjgwNkM5RUFFREE0NzE3AA==","timestamp":"1764325518","text":{"body":"1"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:22.494Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:5::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=40b73337b625a501fa157d953a26208693059a8c","x-hub-signature-256":"sha256=66ac1b8d6bc1e2ca18ccd338553c092029c93232f6acd04b288b5c6b9c4c9afb"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjUzN0JEN0FDNDRCMzMxNjA5MgA=","status":"delivered","timestamp":"1764325522","recipient_id":"5216182384569","conversation":{"id":"a1a5b1c26fbf3995126985b5338060c7","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:22.601Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:9::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=70998bcc6aecdb83a66198f05e8aecc8fdba0b59","x-hub-signature-256":"sha256=a84aceaf019348ad740abe1e52ac9fad1d76f5cfd99434e74bd6b87cd949dc5a"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjUzN0JEN0FDNDRCMzMxNjA5MgA=","status":"sent","timestamp":"1764325522","recipient_id":"5216182384569","conversation":{"id":"a1a5b1c26fbf3995126985b5338060c7","expiration_timestamp":"1764325522","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:23.893Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:73::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=93f96316a34e05f68368a37290e8c33940f5a626","x-hub-signature-256":"sha256=966ac333673f53b3b572c792c72e3220bba6b67b281af6b1278831b53d5eb50c"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjUxRkJBRUJDODcxMkU0MDgyNAA=","status":"sent","timestamp":"1764325523","recipient_id":"5216182384569","conversation":{"id":"9fdf7a01b3e571bdee6b780319110b11","expiration_timestamp":"1764325524","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:24.265Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:5f::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=c505b423fc57a544bacef3b3c817d1dc6d1fb868","x-hub-signature-256":"sha256=78274f6eab469c364ebb23dcb51f867f264153ac6f11bae9b35db09071a90775"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjUxRkJBRUJDODcxMkU0MDgyNAA=","status":"delivered","timestamp":"1764325524","recipient_id":"5216182384569","conversation":{"id":"9fdf7a01b3e571bdee6b780319110b11","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:25:24.267Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:1::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=c505b423fc57a544bacef3b3c817d1dc6d1fb868","x-hub-signature-256":"sha256=78274f6eab469c364ebb23dcb51f867f264153ac6f11bae9b35db09071a90775"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjUxRkJBRUJDODcxMkU0MDgyNAA=","status":"delivered","timestamp":"1764325524","recipient_id":"5216182384569","conversation":{"id":"9fdf7a01b3e571bdee6b780319110b11","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:07.049Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:73::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f3052bd06e75848f8292c3604290775289119368","x-hub-signature-256":"sha256=a3e9da593e67b5abb5bc64ae4eddd32085f896f702e5dbc1f0ccde16d3cf974c"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDODQ3MDBBM0U1Qjg0Qjk3MTE4RTMyNENBOTE4Nzc0AA==","timestamp":"1764325566","text":{"body":"2"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:09.171Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:7::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=6583e37c42ec45266a5f44507e6de796fdd95e56","x-hub-signature-256":"sha256=6b51787cb3073c31fdd0dad077a1e19dbc84a03dd4f00203a85aec42d3cc6c19"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjdFNjkxQTFDOEVBRTk5OTE1MQA=","status":"sent","timestamp":"1764325569","recipient_id":"5216182384569","conversation":{"id":"15b76828d5923c3760dafece093f5635","expiration_timestamp":"1764325569","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:09.577Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:5::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=7c3e4a713e5a44916af4e87dd33e45bf5a2bf2d4","x-hub-signature-256":"sha256=ecfb5f5085f18fbce52d3fd84bd73ad5952867d4b72fe7edb9355631cced62f6"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjdFNjkxQTFDOEVBRTk5OTE1MQA=","status":"delivered","timestamp":"1764325569","recipient_id":"5216182384569","conversation":{"id":"15b76828d5923c3760dafece093f5635","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:10.591Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:7d::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=620b91ba223ea8e1b517280649e0fe56d4113140","x-hub-signature-256":"sha256=5764bc8c8c947d8c8c5d6cc2e9eaa70b7105896df1c802b110a0e561a431d877"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkVCRTEzNjA2OUQzRDI5N0VDOQA=","status":"sent","timestamp":"1764325570","recipient_id":"5216182384569","conversation":{"id":"10df45cdb4ac77795a61aa187821e100","expiration_timestamp":"1764325570","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:10.899Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:40::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=6206e23105dcc814909596f80ca19fcbfd39bda5","x-hub-signature-256":"sha256=bc6d4a66ffc3cf553555cde920a03e41ac65ccfce231758505d50ee70edef173"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkVCRTEzNjA2OUQzRDI5N0VDOQA=","status":"delivered","timestamp":"1764325570","recipient_id":"5216182384569","conversation":{"id":"10df45cdb4ac77795a61aa187821e100","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:10.990Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:8::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=6206e23105dcc814909596f80ca19fcbfd39bda5","x-hub-signature-256":"sha256=bc6d4a66ffc3cf553555cde920a03e41ac65ccfce231758505d50ee70edef173"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkVCRTEzNjA2OUQzRDI5N0VDOQA=","status":"delivered","timestamp":"1764325570","recipient_id":"5216182384569","conversation":{"id":"10df45cdb4ac77795a61aa187821e100","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:23.695Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:5e::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=615e2d7e7e5c7f669385f1e13362a25af5878cea","x-hub-signature-256":"sha256=ffdadc73f8362ef264f26941be1f19cc31b8ec793ecff13156109bdb20ba3567"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDRTIxRUUxMEU1RDRDRTFDRjVDNjQzRTNEMkE1MTM5AA==","timestamp":"1764325583","text":{"body":"4"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:25.798Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=d63190eff5b31616de8b120c92c9e85ba4ef9ace","x-hub-signature-256":"sha256=988c8a26cd82b70bee3af161cc4669ed15fe9d2a5da88ea134eca908bc0b4ea6"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkUwOTEyRDNFNjZFM0Y4M0I0NwA=","status":"sent","timestamp":"1764325585","recipient_id":"5216182384569","conversation":{"id":"d54bcfd30029304da16fcb63ea33bb47","expiration_timestamp":"1764325585","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:25.996Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:c::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=dc893e663d9afc605556eefc6b35dbe0998356e7","x-hub-signature-256":"sha256=2a3f05c4509216b7fe105978646d747c2a3e4e5aebfe4370217b3b2977fe8491"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkUwOTEyRDNFNjZFM0Y4M0I0NwA=","status":"delivered","timestamp":"1764325585","recipient_id":"5216182384569","conversation":{"id":"d54bcfd30029304da16fcb63ea33bb47","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:27.033Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:1::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=692f1799a9f5a17bb35133c397258f7827233b55","x-hub-signature-256":"sha256=3ad4b739df84dcfacffe8bc3b465fe3c745c764b93f1526264573bbfdc2e7f39"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkUwOTEyRDNFNjZFM0Y4M0I0NwA=","status":"delivered","timestamp":"1764325586","recipient_id":"5216182384569","conversation":{"id":"d54bcfd30029304da16fcb63ea33bb47","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:27.647Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:70::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=80c2c8fde7f6af661e563c142ce74c7fc04d27a2","x-hub-signature-256":"sha256=e1c14db1427a1f90373c1ed8b72b3fa5c0f56547c536a3de79f414c95a1430b3"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkQzNTUyMkU0Njc0QURDQTA5NQA=","status":"sent","timestamp":"1764325587","recipient_id":"5216182384569","conversation":{"id":"91b159209637fa2b8203515bed68fca6","expiration_timestamp":"1764325587","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:27.697Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:73::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=83dc682059f50e7c25add217a2a4e9b16c56219e","x-hub-signature-256":"sha256=e7c14f51a35d86044e96ae7b8728b30dcc6a998b72dd44f10a079715a7de98f8"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkQzNTUyMkU0Njc0QURDQTA5NQA=","status":"delivered","timestamp":"1764325587","recipient_id":"5216182384569","conversation":{"id":"91b159209637fa2b8203515bed68fca6","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:48.680Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:3::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=4e0968080a81839a1a14f6cf769314034b478ded","x-hub-signature-256":"sha256=5a45b2a656285da40db392815f2f5ba0722dd265d19b9ebac9f64e0ee332f757"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDOURFQ0VFREZDRTg2QUJFNjRGOUJGNkI2RDk4NTc0AA==","timestamp":"1764325608","text":{"body":"9"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:50.488Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:9::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=a2f5ab01bfdbb4117ee1972d6c720a7170b9541d","x-hub-signature-256":"sha256=7f038b64b53f4b7afcc0b7be83036c1263501f29d574f0428c611eae17b95201"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFEQzdFODFEQjJCOUFGNkNGMAA=","status":"sent","timestamp":"1764325610","recipient_id":"5216182384569","conversation":{"id":"29a042dd42f4605733264f26d21da4d1","expiration_timestamp":"1764325610","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:50.931Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:71::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=3a1d9250446bffc17ea662de61b0e57ec77cca14","x-hub-signature-256":"sha256=870c8f50e6edb625cf201a23bbdf57b456208de7b92bf6952980b920da71b93f"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFEQzdFODFEQjJCOUFGNkNGMAA=","status":"delivered","timestamp":"1764325610","recipient_id":"5216182384569","conversation":{"id":"29a042dd42f4605733264f26d21da4d1","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:52.877Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:74::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=4b0f981c052c357a8758cf9497d34a24a48aa805","x-hub-signature-256":"sha256=0a02b7df7aa38a385cf69212870d05d3046f8d68342232bd7b613e8b37715461"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDMUJBMTkzRjE5QzQ1RkQwNzIxM0NCNkI4Q0VBOEY0AA==","timestamp":"1764325612","text":{"body":"2"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:54.466Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:3::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=cb6e544e8601f8edb05c782d2491ca32d70351c1","x-hub-signature-256":"sha256=cf4ac3bc5ffdd7b19d67cbded39d42bb3fc291f2b4660476e512724e70aa8d02"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFBNDZBNkE2ODc2NjcyOTZDQwA=","status":"sent","timestamp":"1764325614","recipient_id":"5216182384569","conversation":{"id":"22e0edc93ae799a3a0e3ea09193ce1ac","expiration_timestamp":"1764325614","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:54.940Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:5::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=753306d11be757ee860ed7efda00667647141271","x-hub-signature-256":"sha256=36cf52f6d45c3edfe47dd9021a79ba672fc00dba9e2e649a00368426a4d3b13a"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFBNDZBNkE2ODc2NjcyOTZDQwA=","status":"delivered","timestamp":"1764325614","recipient_id":"5216182384569","conversation":{"id":"22e0edc93ae799a3a0e3ea09193ce1ac","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:26:55.118Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:1::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=753306d11be757ee860ed7efda00667647141271","x-hub-signature-256":"sha256=36cf52f6d45c3edfe47dd9021a79ba672fc00dba9e2e649a00368426a4d3b13a"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFBNDZBNkE2ODc2NjcyOTZDQwA=","status":"delivered","timestamp":"1764325614","recipient_id":"5216182384569","conversation":{"id":"22e0edc93ae799a3a0e3ea09193ce1ac","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:00.035Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:7::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=ac58ca1832007be1aff35007c9b8753477e1fd6c","x-hub-signature-256":"sha256=db09970b49d7a8abb3d4213969029529c250bfe53d93321450402f5d81ee5603"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDNTJEQkM2MkM1RERDMjdEQjc3NjA2MjVBMjIwNzdFAA==","timestamp":"1764325619","text":{"body":"4"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:02.170Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:2::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=35e56bf07bb4fd74089767700ec89f4633f10aef","x-hub-signature-256":"sha256=0063ab52ee9b3c7e0ee02ea01e8eaad13cf830569ec06ff90ed6aafb96a9b740"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjk5QTlGQTMxQTc5RjgxQzMwMQA=","status":"sent","timestamp":"1764325622","recipient_id":"5216182384569","conversation":{"id":"868195d22939ec3e38bafc0ce6b08124","expiration_timestamp":"1764325622","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:02.449Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:70::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=1707a84f4543dc8721ae714e62a4ffa73ab224f8","x-hub-signature-256":"sha256=0afa4ddf13cd4f4b611d3bc800e39695269db0718256bdda54ed7760a9ad070e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjk5QTlGQTMxQTc5RjgxQzMwMQA=","status":"delivered","timestamp":"1764325622","recipient_id":"5216182384569","conversation":{"id":"868195d22939ec3e38bafc0ce6b08124","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:02.590Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:71::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=1707a84f4543dc8721ae714e62a4ffa73ab224f8","x-hub-signature-256":"sha256=0afa4ddf13cd4f4b611d3bc800e39695269db0718256bdda54ed7760a9ad070e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjk5QTlGQTMxQTc5RjgxQzMwMQA=","status":"delivered","timestamp":"1764325622","recipient_id":"5216182384569","conversation":{"id":"868195d22939ec3e38bafc0ce6b08124","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:03.853Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:2::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=2990df527f813fbacbe2e1a278ea3ff6f8e663da","x-hub-signature-256":"sha256=77023544277124e4a33414297ea9d7d46c5d99c68ec7962c14bdb9dbffccc918"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjc0OUQzNTBFRjY3QjI5RUEzMwA=","status":"sent","timestamp":"1764325623","recipient_id":"5216182384569","conversation":{"id":"2f3ac85eb04eb6aacbe3c036ffcc309c","expiration_timestamp":"1764325623","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:03.989Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:4b::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=073ca7d9a27a7c21c1ac766c736786f63332fe53","x-hub-signature-256":"sha256=bbfe5209b8a5267db6eace0a1aad5842c6aaa0f695f5651320795837c977f1ca"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjc0OUQzNTBFRjY3QjI5RUEzMwA=","status":"delivered","timestamp":"1764325624","recipient_id":"5216182384569","conversation":{"id":"2f3ac85eb04eb6aacbe3c036ffcc309c","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:04.285Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:8::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=073ca7d9a27a7c21c1ac766c736786f63332fe53","x-hub-signature-256":"sha256=bbfe5209b8a5267db6eace0a1aad5842c6aaa0f695f5651320795837c977f1ca"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjc0OUQzNTBFRjY3QjI5RUEzMwA=","status":"delivered","timestamp":"1764325624","recipient_id":"5216182384569","conversation":{"id":"2f3ac85eb04eb6aacbe3c036ffcc309c","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:42.768Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:7::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=88f0b6e3b53b5e0ff39f88d5e3af8535719273c0","x-hub-signature-256":"sha256=badfcbb9497d472d67f881c0c5277d9ffa0c672df219c3d92f19e9cf15ca3830"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDOTM0RDEwQjRBMDBBRDIxN0ZCQTM3OEJFMzYzNDkxAA==","timestamp":"1764325662","text":{"body":"5"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:44.784Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:40::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=c6ee7a16f60f299db7e0ace3a9b048e34dbfc7c0","x-hub-signature-256":"sha256=c7b67ec286e16da7915b3ebac274e2e4e2a49d83f19ad9667012f313e88e4335"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkM0RDM0RDI0MDRCNkY2QzczOQA=","status":"sent","timestamp":"1764325664","recipient_id":"5216182384569","conversation":{"id":"6299418e2e6fc03af56a7759b90d30d5","expiration_timestamp":"1764325665","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:45.355Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:6::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=7ba3eb95473f8879488d7fc6557b660e0eb3be7b","x-hub-signature-256":"sha256=26605f1d498378fea46d2b7d9038e80a7ccdc532ff02bfe3cb1292889575774a"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkM0RDM0RDI0MDRCNkY2QzczOQA=","status":"delivered","timestamp":"1764325665","recipient_id":"5216182384569","conversation":{"id":"6299418e2e6fc03af56a7759b90d30d5","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:46.333Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:2::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=80e77307dd0742ffda1ad53a142445618a76fd61","x-hub-signature-256":"sha256=b0c4c36e8766dfff39a9f39eab895d4c098e449af8c5c54430e5a6267580db1d"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkM1OEYwNDNEOUQ0MzZFQTE4RgA=","status":"sent","timestamp":"1764325666","recipient_id":"5216182384569","conversation":{"id":"055ecf3b6ccfcab8f4fcd4cd115ba6d8","expiration_timestamp":"1764325666","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:27:46.603Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:5::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=8dc90ef2ed47977e638ca2f6ca208f0ae9c9b292","x-hub-signature-256":"sha256=4635ddcd854300cfd467330a899b35f6ba53f4414b558d9370f25eefbd1fef97"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkM1OEYwNDNEOUQ0MzZFQTE4RgA=","status":"delivered","timestamp":"1764325666","recipient_id":"5216182384569","conversation":{"id":"055ecf3b6ccfcab8f4fcd4cd115ba6d8","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:28:09.272Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:5f::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=7db664a9b9d19c2f6343a79897080668c801b05f","x-hub-signature-256":"sha256=6232c31f354fc9e37d52ea074f3935b05deae0a7be7538d33488ba20764b7575"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDRDQzQjhDRjhFN0RFMkRBOTdDQjA1M0ZBOUMyNEE5AA==","timestamp":"1764325688","text":{"body":"8"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:28:11.194Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:3::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=0127ebf2c3feba4190487f76a8d459e165d3fe99","x-hub-signature-256":"sha256=7df14b25457c7b1459688bdf92533b46b5e8947aeeab05bb2c30c5d6d00f74e9"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFBMzJENjVBQzVCNTkwQTdCMAA=","status":"sent","timestamp":"1764325691","recipient_id":"5216182384569","conversation":{"id":"2a0fd572a2596be2af038510c67ce8a0","expiration_timestamp":"1764325691","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:28:11.556Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:9::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=7fbad216a0cdc3aba289f8b8efdd43c33c16bac5","x-hub-signature-256":"sha256=f7c4a1341c2089877e229ae6ae1fcbb74784f2e48f34e1f6a02d5f505d4bc50d"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFBMzJENjVBQzVCNTkwQTdCMAA=","status":"delivered","timestamp":"1764325691","recipient_id":"5216182384569","conversation":{"id":"2a0fd572a2596be2af038510c67ce8a0","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:28:12.837Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:71::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=83376484d548388393ca521e807f5860ae1c9457","x-hub-signature-256":"sha256=2c55a33b2e252d56f24998b7e899f9888f10377227e1ee839d7363ebdd47a29f"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkI5QUU4Q0QzM0Y0NkZFQzFCOAA=","status":"sent","timestamp":"1764325692","recipient_id":"5216182384569","conversation":{"id":"6b2084061fe9780558770a12e297e082","expiration_timestamp":"1764325693","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:28:13.308Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:41::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=09b8e873f9e5c7673f9c1c61e035c6fa9dc6374d","x-hub-signature-256":"sha256=6b48273eca1db5edb33c9c1250e5fa2a6c0606e906e5812d81f7ae3e34cae53d"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkI5QUU4Q0QzM0Y0NkZFQzFCOAA=","status":"delivered","timestamp":"1764325693","recipient_id":"5216182384569","conversation":{"id":"6b2084061fe9780558770a12e297e082","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:28:13.367Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:4d::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=09b8e873f9e5c7673f9c1c61e035c6fa9dc6374d","x-hub-signature-256":"sha256=6b48273eca1db5edb33c9c1250e5fa2a6c0606e906e5812d81f7ae3e34cae53d"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkI5QUU4Q0QzM0Y0NkZFQzFCOAA=","status":"delivered","timestamp":"1764325693","recipient_id":"5216182384569","conversation":{"id":"6b2084061fe9780558770a12e297e082","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:31:59.048Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:7::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=957339942811d92d687e2b236796d7d2d5576e65","x-hub-signature-256":"sha256=717f8422d4ab8c4b2c482d97e4461eb8e4ad8f61736bab816e166a7aa7e9ce28"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDMUUxNTNFNzQzRTRDRUVDNTgzODFEQzVDRTFCOEVCAA==","timestamp":"1764325918","text":{"body":"7"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:32:01.069Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:52::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=d7c1b764020b3e6377cb12d9247c4c82a91bdcaa","x-hub-signature-256":"sha256=f61a436b4c3948dae2b65fc1568fec2093b3512c235e1a772366ce1867707712"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjZFNDQ4MUM2NTRCODZEMTQxRgA=","status":"sent","timestamp":"1764325921","recipient_id":"5216182384569","conversation":{"id":"b19c23de23cd8f917a88a71a8902e4a6","expiration_timestamp":"1764325921","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:32:01.770Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:5b::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=01f78c66aabde6a44b2bf0f53c6fb0174e84f215","x-hub-signature-256":"sha256=d221c87086e7ac3390170af96e4bafc3af1c4801cd4f18308739bbae6ee74cd2"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkI5Qzg3RTk0RUYwMDBGODZCQgA=","status":"sent","timestamp":"1764325921","recipient_id":"5216182384569","conversation":{"id":"5a063892f454629f64b77b3cab225171","expiration_timestamp":"1764325921","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:32:01.838Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:7::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=5b25a134abe47a992acda59356823d40bef4d815","x-hub-signature-256":"sha256=f8176c093dcb01f01942ef1b33e6598eb3a5d086d1aeb5d94a56257f1e54feb0"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjZFNDQ4MUM2NTRCODZEMTQxRgA=","status":"delivered","timestamp":"1764325921","recipient_id":"5216182384569","conversation":{"id":"b19c23de23cd8f917a88a71a8902e4a6","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:32:02.120Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:52::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=1de3b2f69159b2af9e2636362e817baf4f244561","x-hub-signature-256":"sha256=a5f4bc4dc85b6262ec2d9a8e7668988aab5d6b88f9f40f583e4becf1abe6fb2e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkI5Qzg3RTk0RUYwMDBGODZCQgA=","status":"delivered","timestamp":"1764325922","recipient_id":"5216182384569","conversation":{"id":"5a063892f454629f64b77b3cab225171","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:32:03.253Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:70::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=09df2886b59bc1d4a58c642e806799633697b876","x-hub-signature-256":"sha256=281a68f2e09e1679eae73d63f8fc3bddab391189df10344643d94ca5827be6bb"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjQ4QzgwOTRDMDJCOEY0RDBFOQA=","status":"sent","timestamp":"1764325923","recipient_id":"5216182384569","conversation":{"id":"2713b49c024f5f2a3949e3973d3711d7","expiration_timestamp":"1764325923","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:32:03.662Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:49::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=db7d5730ea0c907ff5952f4b399f88ffe6033bcc","x-hub-signature-256":"sha256=63c51b92c70223d57b5be95ef61eb4fa276f7a9fec871a80245ba848335a61a1"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjQ4QzgwOTRDMDJCOEY0RDBFOQA=","status":"delivered","timestamp":"1764325923","recipient_id":"5216182384569","conversation":{"id":"2713b49c024f5f2a3949e3973d3711d7","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:32:03.797Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"94940315a68a.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:71::","x-forwarded-host":"94940315a68a.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=db7d5730ea0c907ff5952f4b399f88ffe6033bcc","x-hub-signature-256":"sha256=63c51b92c70223d57b5be95ef61eb4fa276f7a9fec871a80245ba848335a61a1"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjQ4QzgwOTRDMDJCOEY0RDBFOQA=","status":"delivered","timestamp":"1764325923","recipient_id":"5216182384569","conversation":{"id":"2713b49c024f5f2a3949e3973d3711d7","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:37.813Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"497","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:73::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=9fa1f08c5cb42c7dd9864439b4dedac7ad36d03f","x-hub-signature-256":"sha256=bf65a8fcb5920321d94ea4ae728f69feb05cabb3e2cd855960d59914db9cb56e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDQUYzODZCRTZCQzlBMTI4N0E1RTAwMzAwOTE2OTVDAA==","timestamp":"1764326437","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:40.038Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:70::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f1baff0a40e364d4557ca1b7605ceea91a3053be","x-hub-signature-256":"sha256=9cbe613fc70a11306cbdd92e69b49de33a398552558fcaa083ce895cf795c47b"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjY5QTA5MjQ0MjU1REMxNEYxQgA=","status":"sent","timestamp":"1764326440","recipient_id":"5216182384569","conversation":{"id":"d0cb860c9870351069127181ec370bb6","expiration_timestamp":"1764326440","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:40.868Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:9::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=b0654616993d0a66f59a46eebc09468aa20153ec","x-hub-signature-256":"sha256=fd224d1d90bc4dbc549ea8f63aedfe30952ea0ee115b8f96acfc7d0e33af31c7"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjY5QTA5MjQ0MjU1REMxNEYxQgA=","status":"delivered","timestamp":"1764326440","recipient_id":"5216182384569","conversation":{"id":"d0cb860c9870351069127181ec370bb6","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:44.743Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:5::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=db1782c513b41307b0a549bf28c7af4e4740e6a5","x-hub-signature-256":"sha256=34963ba09c88bc02089aa8f6cc3faed079372278fcba440e507b1a9f633485d5"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDQTM5NjMyMzAyNjZERUY4RUUwRDlBMjlERTFFNzUwAA==","timestamp":"1764326444","text":{"body":"1"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:46.677Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:47::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=c253cb4529bb14242e0565e03801ee2528a7178f","x-hub-signature-256":"sha256=9da730fcc14747f0723d94110e6e471f7aabe0d49641eb3a7bd1038526f69601"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFEMEEzOUFEQzUzQ0E1MjIzMwA=","status":"sent","timestamp":"1764326446","recipient_id":"5216182384569","conversation":{"id":"4ba38495971e22196131dbf57e18273f","expiration_timestamp":"1764326446","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:47.062Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:5b::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=7e31e69ba46f1e946c66ba8183c3395908590099","x-hub-signature-256":"sha256=4397b66623ae8a6d28fe721c6920f71b2fc9bb765d6141c6a25bf1b9d012546d"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFEMEEzOUFEQzUzQ0E1MjIzMwA=","status":"delivered","timestamp":"1764326446","recipient_id":"5216182384569","conversation":{"id":"4ba38495971e22196131dbf57e18273f","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:47.130Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:73::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=3570f1927904ced243966a30a9ddb9eb2b3797d2","x-hub-signature-256":"sha256=319f3ee429e61741ac9440441f9014c710fc5428040f87ded2cf20ef0e9337b0"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkFEMEEzOUFEQzUzQ0E1MjIzMwA=","status":"delivered","timestamp":"1764326447","recipient_id":"5216182384569","conversation":{"id":"4ba38495971e22196131dbf57e18273f","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:56.139Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:74::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=c859ddf8ce4bfaac216aac3518550bf760629949","x-hub-signature-256":"sha256=7f06068864c18f6df41a33d777a47f7e086242e381b5b9ad52991b62e4abc853"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDQkVEQ0VERUVGOTgwMTM4QTFBRjJBMDg1NjkyRkYzAA==","timestamp":"1764326455","text":{"body":"1"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:58.123Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:57::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=59f24cb3dad4bf6a7e19e7e86fccab6b8476e5ab","x-hub-signature-256":"sha256=bf3cb74052ea4b530840b40e28ca2be25e4cd36cadaf0d246db9635e9b145d4a"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkI5Q0ExMDBERDEwREFFNEIwNQA=","status":"sent","timestamp":"1764326458","recipient_id":"5216182384569","conversation":{"id":"6b91c0b98dc28331286a1098eaa8cbb5","expiration_timestamp":"1764326458","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:58.492Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:74::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f2fffb54b2da8156f92d4a7d4f404e5b1e7bfc9c","x-hub-signature-256":"sha256=c78572614561741ff2d1ce848924e382ea80a6eb56a23d87d8443313e782c943"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkI5Q0ExMDBERDEwREFFNEIwNQA=","status":"delivered","timestamp":"1764326458","recipient_id":"5216182384569","conversation":{"id":"6b91c0b98dc28331286a1098eaa8cbb5","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:40:59.990Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:70::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=ec228ebe3118deae5ec64ef818e2ce3dee214005","x-hub-signature-256":"sha256=cbe03e1c7d4f4fe27cbbbff483d63cd16758d86ebbc7413f883fdaa8a15a0467"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjlBQzc2NDQ3QTZGQzIwNTA0QwA=","status":"sent","timestamp":"1764326459","recipient_id":"5216182384569","conversation":{"id":"20554fe6eea5d6fb2eb021dcdd176841","expiration_timestamp":"1764326459","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:00.099Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:4e::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=ecc719858cf354c57b84212511756b580966d174","x-hub-signature-256":"sha256=748cbd62410b6f455867c8c433ffd598172702f97bccf544233559b5f2c738dd"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjlBQzc2NDQ3QTZGQzIwNTA0QwA=","status":"delivered","timestamp":"1764326460","recipient_id":"5216182384569","conversation":{"id":"20554fe6eea5d6fb2eb021dcdd176841","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:06.003Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:71::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=00da29168b0e7f8edb2259553452807f749ec781","x-hub-signature-256":"sha256=73e2be3a8eca25845f35f980065182e690064e5c573ebb1f5ef8803775d5a715"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDQzlDQjY1Nzk4MTZCM0RDNEU4OENBRTEyNzQyNDMzAA==","timestamp":"1764326465","text":{"body":"5"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:07.909Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:1::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=19fe936dc629a76271259aa386f334b0bbe0a88e","x-hub-signature-256":"sha256=040f4621356be82f302980dfaae814f5a764e6730e2fb6bf79a1ef5a7a03c0cf"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjE3QzEzRDQyMkJCMjNENkVENgA=","status":"sent","timestamp":"1764326467","recipient_id":"5216182384569","conversation":{"id":"325ded710fd99eb52a3dfffcdb45d75f","expiration_timestamp":"1764326468","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:08.154Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:44::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=b5a464314e0f39b1122880d6867d88db8f4a56bd","x-hub-signature-256":"sha256=ae5cce2228dca072755ddc98b1fc4d3f043f8814158415698d43befaccfb3758"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjE3QzEzRDQyMkJCMjNENkVENgA=","status":"delivered","timestamp":"1764326468","recipient_id":"5216182384569","conversation":{"id":"325ded710fd99eb52a3dfffcdb45d75f","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:09.477Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:6::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=6cdbd756024cd309c68536583b504062052e2505","x-hub-signature-256":"sha256=bb1d502383c39c7b8c4803c1bbe6dbd4131807bff15cd1b99250a45fba70edce"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkRCQkZERjREREEyMkQwQkREMwA=","status":"sent","timestamp":"1764326469","recipient_id":"5216182384569","conversation":{"id":"6a0791e94da8ef604ddb75d09f23dde2","expiration_timestamp":"1764326469","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:09.810Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:5b::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=a51ba5971e47987ce8c2fb1d71229d954093cd01","x-hub-signature-256":"sha256=bb22281c37ea45131c7769662db7109a183e04a011a56938635af3114cc0eb3e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkRCQkZERjREREEyMkQwQkREMwA=","status":"delivered","timestamp":"1764326469","recipient_id":"5216182384569","conversation":{"id":"6a0791e94da8ef604ddb75d09f23dde2","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:09.938Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:48::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=a51ba5971e47987ce8c2fb1d71229d954093cd01","x-hub-signature-256":"sha256=bb22281c37ea45131c7769662db7109a183e04a011a56938635af3114cc0eb3e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkRCQkZERjREREEyMkQwQkREMwA=","status":"delivered","timestamp":"1764326469","recipient_id":"5216182384569","conversation":{"id":"6a0791e94da8ef604ddb75d09f23dde2","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:29.154Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:5::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f90d28d018122c3aa6a145e584358c54200c09a2","x-hub-signature-256":"sha256=4ed840a6fa0d206d355a191f121eda3aed0c0250362ffed976b5e9592e4f9f9a"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDRDcwRDI4NDY2Rjk5RDAwRjU4NzA4OUUyNTNFMTcxAA==","timestamp":"1764326489","text":{"body":"8"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:30.971Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:72::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=1a1a491e685d4d18409fef04e0c387e894a144fc","x-hub-signature-256":"sha256=9b09868effc4ae2bc1de1e05425c1421c2650641122aef73f97107601f35376e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjZDNzY4QkU1M0MzRkJCMDU5NAA=","status":"sent","timestamp":"1764326491","recipient_id":"5216182384569","conversation":{"id":"50661f5fd2eb96012269ffa180ce1e4c","expiration_timestamp":"1764326491","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:31.443Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:9::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=acd075d27f9cdca53ca42ec52a5b69d40d0d66c3","x-hub-signature-256":"sha256=fbf55c740d39cf0a0820cd3b05475c4745ab1835ed82e44ae14d151acc5aaece"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjZDNzY4QkU1M0MzRkJCMDU5NAA=","status":"delivered","timestamp":"1764326491","recipient_id":"5216182384569","conversation":{"id":"50661f5fd2eb96012269ffa180ce1e4c","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:32.650Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:71::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=7e4baba7630d1f6dba253060d646942a759d8190","x-hub-signature-256":"sha256=2685a11f533bc3f5a9839eac3d32d329df5ec48e99a6dd04b4c86f67a7d635e3"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkQxMEM3RkQyN0VCRDAxQkQ2RAA=","status":"sent","timestamp":"1764326492","recipient_id":"5216182384569","conversation":{"id":"eba59fb6328b47149dfe9ead5cfc8542","expiration_timestamp":"1764326492","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:33.133Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:8::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f8c6581ec63a36e2f35a80dc3f1e678615f24fda","x-hub-signature-256":"sha256=73181a57da3d62dd461f8d761a1251b030972a3f369573611654e0e7ee9be53e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkQxMEM3RkQyN0VCRDAxQkQ2RAA=","status":"delivered","timestamp":"1764326493","recipient_id":"5216182384569","conversation":{"id":"eba59fb6328b47149dfe9ead5cfc8542","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:33.225Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:8::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f8c6581ec63a36e2f35a80dc3f1e678615f24fda","x-hub-signature-256":"sha256=73181a57da3d62dd461f8d761a1251b030972a3f369573611654e0e7ee9be53e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkQxMEM3RkQyN0VCRDAxQkQ2RAA=","status":"delivered","timestamp":"1764326493","recipient_id":"5216182384569","conversation":{"id":"eba59fb6328b47149dfe9ead5cfc8542","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:34.644Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:3::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=92f8a3f7da07751b946efd5688c7aa21a3f34b52","x-hub-signature-256":"sha256=513d996e1c6c61f4a82fdd2ce5a3cedf11bcf54267122145e2a2fef5ce9b23ca"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDRUFGRDBEMEM3NzJCREU2OUE2MkIzMjUzMTJDNkYzAA==","timestamp":"1764326494","text":{"body":"7"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:36.328Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:72::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=f6c9bdfa4ddab9aad289622d8a1d01e3b1510a4a","x-hub-signature-256":"sha256=9994c5340930bb386b09231bbe3d82905c0515122b82a1f6df522237c1c666c1"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjFFMzJGRUU3NzNFMjIwNjkyRAA=","status":"sent","timestamp":"1764326496","recipient_id":"5216182384569","conversation":{"id":"d1cde4e22f8f0c963c41f9e8e489a89b","expiration_timestamp":"1764326496","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:36.675Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:4d::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=9f17c7611a6059ae51cbc1430fd8ecd9f555d4fb","x-hub-signature-256":"sha256=d30df3aa2d0e84453b4d0b9bca498e46d05ec9c9aaae2391064372c230eb882e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjFFMzJGRUU3NzNFMjIwNjkyRAA=","status":"delivered","timestamp":"1764326496","recipient_id":"5216182384569","conversation":{"id":"d1cde4e22f8f0c963c41f9e8e489a89b","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:36.677Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:4::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=9f17c7611a6059ae51cbc1430fd8ecd9f555d4fb","x-hub-signature-256":"sha256=d30df3aa2d0e84453b4d0b9bca498e46d05ec9c9aaae2391064372c230eb882e"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjFFMzJGRUU3NzNFMjIwNjkyRAA=","status":"delivered","timestamp":"1764326496","recipient_id":"5216182384569","conversation":{"id":"d1cde4e22f8f0c963c41f9e8e489a89b","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:37.715Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:e::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=d934909d28412e9d8ef1d58a34d3f6588c33f544","x-hub-signature-256":"sha256=794f6b4935a9d34fbabc016a47c7fa61a820ab1372a1d5027080f45d0f4bb9fe"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjRBNUQ2ODM0NzYzQTgzOUQ2NAA=","status":"sent","timestamp":"1764326497","recipient_id":"5216182384569","conversation":{"id":"611c2927ef1553b83b96165cb66e4eb2","expiration_timestamp":"1764326497","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:38.138Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:47::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=6cd031df8e20f5c6cf51fae811ae9a93db19bd56","x-hub-signature-256":"sha256=b64faeea11a4e13c44b895a571376d2d33548208928f61d918c9480850463998"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjRBNUQ2ODM0NzYzQTgzOUQ2NAA=","status":"delivered","timestamp":"1764326498","recipient_id":"5216182384569","conversation":{"id":"611c2927ef1553b83b96165cb66e4eb2","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:38.306Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:c::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=6cd031df8e20f5c6cf51fae811ae9a93db19bd56","x-hub-signature-256":"sha256=b64faeea11a4e13c44b895a571376d2d33548208928f61d918c9480850463998"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjRBNUQ2ODM0NzYzQTgzOUQ2NAA=","status":"delivered","timestamp":"1764326498","recipient_id":"5216182384569","conversation":{"id":"611c2927ef1553b83b96165cb66e4eb2","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:39.223Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=42ae8af7ebba2efffb48928e6e21f5df7bc4cfad","x-hub-signature-256":"sha256=e564521b76534abcb4e1708eb1bf58c3586c6cb91510b7e37a1037bc685c43a4"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjhBOUE2NEE2MEI5Njk0QTJGRAA=","status":"sent","timestamp":"1764326499","recipient_id":"5216182384569","conversation":{"id":"46c4cfb1bf49f970861febf954e54aee","expiration_timestamp":"1764326499","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:39.807Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:22ff:52::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=41abd2b85589aade6c42f6cdb7d4c16628c6f819","x-hub-signature-256":"sha256=02de6b39a97e0fd8db63ebf2f722d0668211ebb15e27ae12be9db42ab7a1983d"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjhBOUE2NEE2MEI5Njk0QTJGRAA=","status":"delivered","timestamp":"1764326499","recipient_id":"5216182384569","conversation":{"id":"46c4cfb1bf49f970861febf954e54aee","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:41:39.914Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:10::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=41abd2b85589aade6c42f6cdb7d4c16628c6f819","x-hub-signature-256":"sha256=02de6b39a97e0fd8db63ebf2f722d0668211ebb15e27ae12be9db42ab7a1983d"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjhBOUE2NEE2MEI5Njk0QTJGRAA=","status":"delivered","timestamp":"1764326499","recipient_id":"5216182384569","conversation":{"id":"46c4cfb1bf49f970861febf954e54aee","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:42:22.676Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"494","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:71::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=273170cbc3f34039905bdf7d54364657d98ef026","x-hub-signature-256":"sha256=064877bccd947b4d2beac11c50f1a37c2c8ab1e1307e8a0773d5412529a95446"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"contacts":[{"profile":{"name":"David Mercado"},"wa_id":"5216182384569"}],"messages":[{"from":"5216182384569","id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABIYIEFDMzYzRDNEQjEwNjM2RjQ5MjBFQUM0NTZFM0Y4N0RFAA==","timestamp":"1764326542","text":{"body":"7"},"type":"text"}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:42:25.150Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:5::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=cdfaa83197093858c48e61e812a2e7e940570404","x-hub-signature-256":"sha256=1edf43caf521e5c861276fe058e2e8c140c457394cf7122c999a0310ea89422a"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkRDRjNEREFBNTJGRTQ2Qzk2OAA=","status":"sent","timestamp":"1764326544","recipient_id":"5216182384569","conversation":{"id":"b433e0846773169f9f9fb445d87e7eda","expiration_timestamp":"1764326545","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:42:25.376Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:71::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=08c812baf446ff107eaea6754086ac3a46a82c7d","x-hub-signature-256":"sha256=dfadad44235475ef5866b37f2ff93c340c6f02b58193054ec74684602f36c33f"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkRDRjNEREFBNTJGRTQ2Qzk2OAA=","status":"delivered","timestamp":"1764326545","recipient_id":"5216182384569","conversation":{"id":"b433e0846773169f9f9fb445d87e7eda","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:42:26.102Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff:10::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=36a2e5f4571aa8f3f0183293586dfd14d6afa433","x-hub-signature-256":"sha256=b2ffb9016e373830417d61797ca5884bce3824096eeb07593bbc6535d9fc351b"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjY3NTNEMUQ5QTE0ODRBMkExQQA=","status":"sent","timestamp":"1764326546","recipient_id":"5216182384569","conversation":{"id":"43046255903ad4e541c7ab362ccb341e","expiration_timestamp":"1764326546","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:42:26.579Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:12ff:71::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=918e5bfd0315edc42c4919eed701679be54271f0","x-hub-signature-256":"sha256=a6174ee42fb6d2971615205bc857bee7af17a1b2c286a0b2ef918c9625edcd73"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEjY3NTNEMUQ5QTE0ODRBMkExQQA=","status":"delivered","timestamp":"1764326546","recipient_id":"5216182384569","conversation":{"id":"43046255903ad4e541c7ab362ccb341e","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:42:27.707Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"614","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:21ff::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=896732c06a23defabb36a29ee3c25d11ce34f164","x-hub-signature-256":"sha256=320893dc8a26a642881c3509902bba4dd7e3f1baac2a2a3ccdb18a5f562614c3"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkIwOTUzQTc2RTQzMENFMjMzRAA=","status":"sent","timestamp":"1764326547","recipient_id":"5216182384569","conversation":{"id":"3b1542b7923471d32fc441bd09a30ea0","expiration_timestamp":"1764326547","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:42:28.100Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:73::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=14bdacafbebecb48afe646a0d65e65f7fc69add2","x-hub-signature-256":"sha256=88116cbe4a401a28682d01efa9e2f6263d8148867b61734f4ceeaf5d63c82143"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkIwOTUzQTc2RTQzMENFMjMzRAA=","status":"delivered","timestamp":"1764326548","recipient_id":"5216182384569","conversation":{"id":"3b1542b7923471d32fc441bd09a30ea0","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
+
+2025-11-28T10:42:28.253Z - WEBHOOK RECEIVED:
+- Method: POST
+- URL: /webhook
+- Headers: {"host":"6cd65593dee4.ngrok-free.app","user-agent":"facebookexternalua","content-length":"583","accept":"*/*","accept-encoding":"deflate, gzip","content-type":"application/json","x-forwarded-for":"2a03:2880:10ff:4b::","x-forwarded-host":"6cd65593dee4.ngrok-free.app","x-forwarded-proto":"https","x-hub-signature":"sha1=14bdacafbebecb48afe646a0d65e65f7fc69add2","x-hub-signature-256":"sha256=88116cbe4a401a28682d01efa9e2f6263d8148867b61734f4ceeaf5d63c82143"}
+- Payload: {"object":"whatsapp_business_account","entry":[{"id":"870076792241843","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"15551561156","phone_number_id":"870543829477848"},"statuses":[{"id":"wamid.HBgNNTIxNjE4MjM4NDU2ORUCABEYEkIwOTUzQTc2RTQzMENFMjMzRAA=","status":"delivered","timestamp":"1764326548","recipient_id":"5216182384569","conversation":{"id":"3b1542b7923471d32fc441bd09a30ea0","origin":{"type":"service"}},"pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+----------------------------------------
